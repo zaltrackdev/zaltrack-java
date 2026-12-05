@@ -5,7 +5,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>dev.zaltrack</groupId>
   <artifactId>zaltrack</artifactId>
-  <version>0.1.0</version>
+  <version>0.3.0</version>
   <packaging>jar</packaging>
   <name>ZalTrack Java SDK</name>
   <description>Official Java SDK for the ZalTrack Zalando price tracking API.</description>

@@ -26,14 +26,14 @@ Then add it to your project. Maven:
 <dependency>
   <groupId>dev.zaltrack</groupId>
   <artifactId>zaltrack</artifactId>
-  <version>0.1.0</version>
+  <version>0.3.0</version>
 </dependency>
 ```
 
 Gradle, with `mavenLocal()` in your repositories:
 
 ```kotlin
-implementation("dev.zaltrack:zaltrack:0.1.0")
+implementation("dev.zaltrack:zaltrack:0.3.0")
 ```
 
 ## Get your API key
@@ -143,7 +143,7 @@ ZalTrackClient client = ZalTrackClient.builder()
 | `getProduct()` | GET `/products/{id}` | The product's latest state and every price read of the period, oldest first. The history covers every read of this article reference on thi… |
 | `listProducts()` | GET `/products` | Your watchlist, newest first, with each product's latest state and its recent prices (trend). Filter with article_id (and marketplace) to k… |
 | `searchZalando()` | GET `/search` | Zalando search results (sponsored included), to find the article reference of a product. Free, limited to 30 searches per hour. |
-| `trackProduct()` | POST `/products` | Adds an article reference or a Zalando link to your watchlist. The first check runs in the background within seconds (checking is true unti… |
+| `trackProduct()` | POST `/products` | Adds an article reference or a Zalando link to your watchlist. A reference alone works only for an article ZalTrack already knows (a search… |
 | `updateProduct()` | PATCH `/products/{id}` | Target price, drop alerts, check interval, or pause. Send only what changes. On the free plan, alerts (price drop, back in stock, target pr… |
 
 ## All ZalTrack SDKs

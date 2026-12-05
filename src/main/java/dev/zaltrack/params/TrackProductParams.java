@@ -33,7 +33,7 @@ public final class TrackProductParams implements ZalTrackParams {
 
     private Builder() {}
 
-    /** Required. article reference (NI112N022-A11) or Zalando product link */
+    /** Required. article reference (NI112N022-A11) or Zalando product link. A reference alone works only for an article ZalTrack already knows (a search result, or one added by its link before): otherwise send its link. */
     public Builder product(String value) {
       values.put("product", value);
       return this;

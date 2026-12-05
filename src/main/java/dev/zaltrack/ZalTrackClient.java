@@ -41,7 +41,7 @@ public final class ZalTrackClient {
   public static final String API_KEY_ENVIRONMENT_VARIABLE = "ZALTRACK_API_KEY";
 
   /** SDK version sent in the User-Agent header. */
-  public static final String VERSION = "0.1.0";
+  public static final String VERSION = "0.3.0";
 
   /** Tasks run at the same time by {@link #batch}. */
   public static final int DEFAULT_CONCURRENCY = 10;
@@ -179,7 +179,7 @@ public final class ZalTrackClient {
   }
 
   /**
-   * Price history of any article reference. Every price ZalTrack read for an article reference on a marketplace over the period, whoever tracks it, oldest first, with the lowest, highest and average of those prices. A history of more than 5000 points is thinned evenly, keeping its f…
+   * Price history of any article reference. Every price ZalTrack read for an article reference on a marketplace over the period, whoever tracks it, oldest first, with the lowest, highest and average of those prices. A price the store gave in another currency than the marketplace's i…
    *
    * <p>{@code GET /history}
    */
@@ -235,7 +235,7 @@ public final class ZalTrackClient {
   }
 
   /**
-   * Track a product. Adds an article reference or a Zalando link to your watchlist. The first check runs in the background within seconds (checking is true until then): poll GET /products/{id}, or send wait: true to get the answer once it's done (up to 45 seco…
+   * Track a product. Adds an article reference or a Zalando link to your watchlist. A reference alone works only for an article ZalTrack already knows (a search result, or one added by its link before): otherwise send its link. The first check runs in the back…
    *
    * <p>{@code POST /products}
    */
